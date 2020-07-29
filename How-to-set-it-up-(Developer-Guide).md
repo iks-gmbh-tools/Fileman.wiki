@@ -1,4 +1,4 @@
-Check out the source code from this repository.
+Check out the source code from this repository. (As we are on GitHub here, we assume that you are already familiar with Git and know how to set it up. If not, there are plenty of guides available online to help you with getting started.)
 
 What you need to get started:
 
