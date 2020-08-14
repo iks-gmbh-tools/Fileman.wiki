@@ -1,7 +1,8 @@
-TODO:
+## Example 1: Technical Property Files
+Adlyn is system administrator of an IT department. She is responsible for a whole landscape of computer systems which depend on each other. To keep this running many system configuarion settings used in several places must match (e.g. the URL of a particular service in a specific environment). To avoid Copy-And-Paste she uses a file hosting system accessible to other system. There is a defined config file hosted which is fetched from all dependent systems. Adlyn uses this file as single point of truth for the whole system landscape. The config file is well protected from unintentional modification and finely version controlled.
 
-Example 1: Technical Property Files
+## Example 2: Script File with business logic
+Devri is software developer and consultant. Frequently he has to answer one of the following the questions: "How much effort is it to implement this?", "Do we need a deployment for that?" or "Does the application has a config switch for this?". To avoid those questions he plans to outsource business logic from source code to configuration data. Those data are represented by script files. The script files are hosted on a file managing system. Each script based application fetches at runtime the script in its current version from the file manager and executes it. This way, business logic becomes configuration data. In domains where business rules change rapidly, modification are possible without deployment. In large companies where operattion and development is neatly separated, such an mechanism causes much pleasure.
 
-Example 2: Script File with business logic
-
-Example 3: Logos and customer dependent data
+## Example 3: Logos and customer dependent data
+Dora is a domain expert for an online sales platform and contact person for important customer (sellers). Customers contact her for modifying their online presence on the platform. Logos and ad texts change frequently. Those customer data is stored in a file managing system that provides these data to platform services that render the pages of the customer platform presence. Dora simply has to proof the format of the datas files and to upload the new customer data files on the file manager. Unfortunately for Dora, the customers cannot do this by their own. The file manager is only accessible from the internet. She plans to suggest to change this.
