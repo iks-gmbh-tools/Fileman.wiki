@@ -2,7 +2,7 @@ Check out the source code from this repository. (As we are on GitHub here, we as
 
 What you need to participate in the development of the FileMan project:
 
-1) Frontend
+# 1) Frontend
 
 You will need an IDE that is able to work with Angular (i.e. have an integration for TypeScript, HTML, CSS). A good IDE for this is Visual Studio Code, which is available for free under https://code.visualstudio.com/
 
@@ -16,7 +16,7 @@ Afterwards, you can run the command "ng serve", so that the FileMan frontend is 
 
 To run the tests, you can run the command "ng test".
 
-2) Backend
+# 2) Backend
 
 You will need an IDE that is able to work with Java and Spring Boot (and the Spring framework in general). A good IDE for this is Eclipse, which can be downloaded for free under https://www.eclipse.org/downloads/
 
