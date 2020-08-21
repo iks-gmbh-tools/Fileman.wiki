@@ -3,7 +3,7 @@ Check out the source code from this repository. (As we are on GitHub here, we as
 What you need to participate in the development of the FileMan project:
 
 ## 1) Frontend
-The frontend is based on Angular. So you need a corresponding IDE (i.e. have an integration for TypeScript, HTML, CSS). A good and free IDE for this is [Visual Studio Code](https://code.visualstudio.com/). To apply Angular, you will need to configure your IDE:
+The frontend is based on Angular. So you need a corresponding IDE (i.e. for support of TypeScript, HTML, CSS). A good and free IDE for this is [Visual Studio Code](https://code.visualstudio.com/). To apply Angular, you will need to configure your IDE:
 - You need to install Node.js in order to use its package manager (npm), which you need to work with Angular. Node.js can be downloaded under https://nodejs.org/en/download/
 - With Node.js installed, you can install the Angular CLI with the terminal command "npm install -g @angular/cli".
 
