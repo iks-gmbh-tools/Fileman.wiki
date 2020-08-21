@@ -16,17 +16,14 @@ d) Execute the command `ng serve`. (This will make the FileMan frontend availabl
 To run the implemented Unit Tests, execute `ng test`.
 
 ## 2) Backend
+The backend is based on Java and Spring. A good and free IDE for this is [Eclipse](https://www.eclipse.org/). Eclipse and the Fileman-Backend needs Java VM. We recommend Java 10 or higher. Download *Java* [here](https://www.oracle.com/de/java/technologies/javase-downloads.html). Finally, you need the build tool *Maven*. Download *Maven* [here](https://maven.apache.org/download.cgi).
 
-You will need an IDE that is able to work with Java and Spring Boot (and the Spring framework in general). A good IDE for this is Eclipse, which can be downloaded for free under https://www.eclipse.org/downloads/
+a) To initially build the FileMan backend, you need to navigate into the "Fileman-Backend" subdirectory under your chosen Git checkout path and run the Maven command `mvn clean install`.
 
-Two more installations are needed:
-- You need to install the Java JDK, version 10 or higher. The latest version can be found under https://www.oracle.com/de/java/technologies/javase-downloads.html
-- You need to install the build tool Maven, which can be downloaded under https://maven.apache.org/download.cgi
+b) The first time you start the application, uncomment the line `spring.datasource.data = classpath:/insertDefaultData.sql"` in the file *Fileman-Backend/src/main/resources/application.properties*, so that the H2 database will be created with its initial contents.
 
-To initially build the FileMan backend, you need to navigate into the "Fileman-Backend" subdirectory under your chosen Git checkout path and run the command "mvn clean install" there.
+c) Once the build has been successfully completed, the backend can be run by executing the class *Fileman-Backend/src/main/java/com/iksgmbh/fileman/backend/FilemanBackend.java* as "Java Application". The backend is then available under "http://localhost:10002/fileman/".
 
-Once the build has been successfully completed, the backend can be run by executing the class "Fileman-Backend/src/main/java/com/iksgmbh/fileman/backend/FilemanBackend.java" as "Java Application". The backend is then available under "http://localhost:10002/fileman/".
-
-Hint: The first time you start the application, you will need to uncomment the line "spring.datasource.data = classpath:/insertDefaultData.sql" in the file "Fileman-Backend/src/main/resources/application.properties", so that the H2 database will be created with its initial contents.
+d) Comment the line `spring.datasource.data = classpath:/insertDefaultData.sql"` in the file *Fileman-Backend/src/main/resources/application.properties* in order to avoid a failure when starting the backend a second time.
 
 After starting the backend, you can view the database contents under "http://localhost:10002/fileman/db".
