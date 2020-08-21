@@ -1,4 +1,4 @@
-Check out the source code from this repository. (As we are on GitHub here, we assume that you are already familiar with Git and know how to set it up. If not, there are plenty of guides available online to help you with getting started.)
+Check out the source code from this repository. (As we are on GitHub here, we assume that you are already familiar with Git and know how to set it up. If not, see e.g. [here](https://www.tutorialspoint.com/git/index.htm).)
 
 What you need to participate in the development of the FileMan project:
 
