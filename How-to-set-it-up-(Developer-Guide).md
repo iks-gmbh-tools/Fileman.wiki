@@ -7,13 +7,13 @@ The frontend is based on Angular. So you need a corresponding IDE (i.e. for supp
 
 a) Install *Node.js* (a required package manager shortly called *npm*). Downloaded it [here](https://nodejs.org/en/download/). 
 
-b) With Node.js installed, install *Angular CLI* by executing the command `npm install -g @angular/cli` in the terminal of the IDE.
+b) Install *Angular CLI* by executing the command `npm install -g @angular/cli` in the terminal of the IDE.
 
-Now, to be able to work with the FileMan frontend, you need to navigate into the "Fileman-Frontend" subdirectory under your chosen Git checkout path and run the command "npm install" there. This will download all necessary dependencies into a subfolder "node_modules", which is quite large in size and therefore not part of the resources uploaded into the FileMan Git repository.
+c) Navigate into the "Fileman-Frontend" subdirectory under your chosen Git checkout path and run the command `npm install`. This will download all necessary dependencies into a subfolder "node_modules". (This is large and therefore not contained in the Fileman GitHub repository.)
 
-Afterwards, you can run the command "ng serve", so that the FileMan frontend is built and made available under "http://localhost:4200/fileman".
+d) Execute the command `ng serve`. (This will make the FileMan frontend available under "http://localhost:4200/fileman").
 
-To run the tests, you can run the command "ng test".
+To run the implemented Unit Tests, execute `ng test`.
 
 ## 2) Backend
 
