@@ -16,7 +16,7 @@ d) Execute the command `ng serve`. (This will make the FileMan frontend availabl
 To run the implemented Unit Tests, execute `ng test`.
 
 ## 2) Backend
-The backend is based on Java and Spring. A good and free IDE for this is [Eclipse](https://www.eclipse.org/). Eclipse and the Fileman-Backend needs Java VM. We recommend Java 10 or higher. Download *Java* [here](https://www.oracle.com/de/java/technologies/javase-downloads.html). Finally, you need the build tool *Maven*. Download *Maven* [here](https://maven.apache.org/download.cgi).
+The backend is based on Java and Spring. A good and free IDE for this is [Eclipse](https://www.eclipse.org/). Eclipse and the Fileman-Backend need the Java VM. For development, you need to download the Java Development Kit (JDK). The minimum version needed to work with the backend is Java 8. However, we recommend using Java 10 or higher. Download *Java* [here](https://www.oracle.com/de/java/technologies/javase-downloads.html). Finally, you need the build tool *Maven*. Download *Maven* [here](https://maven.apache.org/download.cgi).
 
 a) To initially build the FileMan backend, you need to navigate into the "Fileman-Backend" subdirectory under your chosen Git checkout path and run the Maven command `mvn clean install`.
 
