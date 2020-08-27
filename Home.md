@@ -1,5 +1,5 @@
 # Storing, managing and providing version-controlled files
-That is what *Fileman* is made for. You have no need for this? Read [these examples](Fileman Application Cases) and re-think your opinion.
+That is what *Fileman* is made for. You have no need for this? Read [[these examples (Fileman Application Cases)]] and re-think your opinion.
 
 ***
 
