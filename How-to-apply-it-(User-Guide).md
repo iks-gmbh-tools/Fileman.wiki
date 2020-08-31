@@ -23,4 +23,4 @@ For uploading subsequent versions of the same file (by re-selecting a file in th
 ## Downloading files
 Files can be downloaded in 2 ways:
 - manually: after login with a user (all user types) by clicking on the "Download" action icon in one of the file layouts.
-- automatically: from another application. Details about the integration with another application are given in the [Architectural Guide]((How it is designed (Architectural Guide)).
+- automatically: from another application. Details about the integration with another application are given in the [Architectural Guide](How-it-is-designed-(Architectural-Guide)).
