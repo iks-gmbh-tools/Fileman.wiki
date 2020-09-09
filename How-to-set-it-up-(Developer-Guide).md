@@ -1,6 +1,6 @@
 Check out the source code from this repository. (As we are on GitHub here, we assume that you are already familiar with Git and know how to set it up. If not, see e.g. [here](https://www.tutorialspoint.com/git/index.htm).)
 
-What you need to participate in the development of the FileMan project:
+What you need to participate in the development of the Fileman project:
 
 ## 1) Frontend
 The frontend is based on Angular. So you need a corresponding IDE (i.e. for support of TypeScript, HTML, CSS). A good and free IDE for this is [Visual Studio Code](https://code.visualstudio.com/). To build an run the frontend, you will need to execute the following steps:
@@ -11,14 +11,14 @@ b) Install the *Angular CLI* by executing the command `npm install -g @angular/c
 
 c) Navigate into the "Fileman-Frontend" subdirectory under your chosen Git checkout path and run the command `npm install`. This will download all necessary dependencies into a subfolder "node_modules". (This is large and therefore not contained in the Fileman GitHub repository.)
 
-d) Execute the command `ng serve`. (This will make the FileMan frontend available under "http://localhost:4200/fileman").
+d) Execute the command `ng serve`. (This will make the Fileman frontend available under "http://localhost:4200/fileman").
 
 To run the implemented Unit Tests, execute `ng test`.
 
 ## 2) Backend
 The backend is based on Java and Spring. A good and free IDE for this is [Eclipse](https://www.eclipse.org/). Eclipse and the Fileman-Backend need the Java VM. For development, you need to download the Java Development Kit (JDK). The minimum version needed to work with the backend is Java 8. However, we recommend using Java 10 or higher. Download *Java* [here](https://www.oracle.com/de/java/technologies/javase-downloads.html). Finally, you need the build tool *Maven*. Download *Maven* [here](https://maven.apache.org/download.cgi).
 
-a) To initially build the FileMan backend, you need to navigate into the "Fileman-Backend" subdirectory under your chosen Git checkout path and run the Maven command `mvn clean install`.
+a) To initially build the Fileman backend, you need to navigate into the "Fileman-Backend" subdirectory under your chosen Git checkout path and run the Maven command `mvn clean install`.
 
 b) The first time you start the application, uncomment the line `spring.datasource.data = classpath:/insertDefaultData.sql"` in the file *Fileman-Backend/src/main/resources/application.properties*, so that the H2 database will be created with its initial contents.
 
