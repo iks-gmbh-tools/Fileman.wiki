@@ -1,4 +1,4 @@
-Hint: This is mainly a shorter version of the [Developer Guide](How to set it up (Developer Guide)). The Operator Guide focuses on what needs to be done to **run** the Fileman application, while the Developer Guide also includes everything you need to know when taking part in development (e.g. setting up an IDE).
+Hint: This is mainly a shorter version of the [Developer Guide](How-to-set-it-up-(Developer-Guide)). The Operator Guide focuses on what needs to be done to **run** the Fileman application, while the Developer Guide also includes everything you need to know when taking part in development (e.g. setting up an IDE).
 
 Check out the source code from this repository. (As we are on GitHub here, we assume that you are already familiar with Git and know how to set it up. If not, see e.g. [here](https://www.tutorialspoint.com/git/index.htm).)
 
