@@ -2,7 +2,7 @@ Hint: This is mainly a shorter version of the [Developer Guide](How-to-set-it-up
 
 Check out the source code from this repository. (As we are on GitHub here, we assume that you are already familiar with Git and know how to set it up. If not, see e.g. [here](https://www.tutorialspoint.com/git/index.htm).)
 
-What you need to run the FileMan application:
+What you need to run the Fileman application:
 
 ## 1) Frontend - Setup
 
@@ -14,7 +14,7 @@ c) Navigate into the "Fileman-Frontend" subdirectory under your chosen Git check
 
 ## 2) Frontend - Running the application
 
-a) Navigate into the "Fileman-Frontend" subdirectory under your chosen Git checkout path and run the command `ng serve`. Now execute the command `ng serve`. (This will make the FileMan frontend available under "http://localhost:4200/fileman").
+a) Navigate into the "Fileman-Frontend" subdirectory under your chosen Git checkout path and run the command `ng serve`. Now execute the command `ng serve`. (This will make the Fileman frontend available under "http://localhost:4200/fileman").
 
 ## 3) Backend - Setup
 
@@ -22,7 +22,7 @@ a) Download *Java* [here](https://www.oracle.com/de/java/technologies/javase-dow
 
 b) Download the build tool *Maven* [here](https://maven.apache.org/download.cgi).
 
-c) To initially build the FileMan backend, you need to navigate into the "Fileman-Backend" subdirectory under your chosen Git checkout path and run the Maven command `mvn clean install`.
+c) To initially build the Fileman backend, you need to navigate into the "Fileman-Backend" subdirectory under your chosen Git checkout path and run the Maven command `mvn clean install`.
 
 d) The first time you start the application, uncomment the line `spring.datasource.data = classpath:/insertDefaultData.sql"` in the file *Fileman-Backend/src/main/resources/application.properties*, so that the H2 database will be created with its initial contents.
 
