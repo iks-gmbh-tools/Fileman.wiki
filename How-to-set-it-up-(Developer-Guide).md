@@ -3,11 +3,11 @@ Check out the source code from this repository. (As we are on GitHub here, we as
 What you need to participate in the development of the FileMan project:
 
 ## 1) Frontend
-The frontend is based on Angular. So you need a corresponding IDE (i.e. for support of TypeScript, HTML, CSS). A good and free IDE for this is [Visual Studio Code](https://code.visualstudio.com/). To apply Angular, you will need to configure your IDE:
+The frontend is based on Angular. So you need a corresponding IDE (i.e. for support of TypeScript, HTML, CSS). A good and free IDE for this is [Visual Studio Code](https://code.visualstudio.com/). To build an run the frontend, you will need to execute the following steps:
 
 a) Install *Node.js* (as you need its package manager *Node Package Manager*, shortly called *npm*). Download it [here](https://nodejs.org/en/download/). 
 
-b) Install *Angular CLI* by executing the command `npm install -g @angular/cli` in the terminal of the IDE.
+b) Install the *Angular CLI* by executing the command `npm install -g @angular/cli` in the terminal of the IDE.
 
 c) Navigate into the "Fileman-Frontend" subdirectory under your chosen Git checkout path and run the command `npm install`. This will download all necessary dependencies into a subfolder "node_modules". (This is large and therefore not contained in the Fileman GitHub repository.)
 
@@ -24,6 +24,6 @@ b) The first time you start the application, uncomment the line `spring.datasour
 
 c) Once the build has been successfully completed, the backend can be run by executing the class *Fileman-Backend/src/main/java/com/iksgmbh/fileman/backend/FilemanBackend.java* as "Java Application". The backend is then available under "http://localhost:10002/fileman/".
 
-d) Comment the line `spring.datasource.data = classpath:/insertDefaultData.sql"` in the file *Fileman-Backend/src/main/resources/application.properties* in order to avoid a failure when starting the backend a second time.
+d) Comment the line `spring.datasource.data = classpath:/insertDefaultData.sql"` in the file *Fileman-Backend/src/main/resources/application.properties* again, in order to avoid a failure when starting the backend a second time.
 
 After starting the backend, you can view the database contents under "http://localhost:10002/fileman/db".
