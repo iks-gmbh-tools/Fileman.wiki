@@ -15,7 +15,7 @@ That is what *Fileman* is made for. You have no need for this? Read [these examp
  
 ***
 
-Current version: **1.1.0**
+Current version: **1.0.0**
 
 Copyright by [IKS GmbH](https://www.iks-gmbh.com)
 
