@@ -9,11 +9,13 @@ That is what *Fileman* is made for. You have no need for this? Read [these examp
 
 [[How to set it up (Developer Guide)]]
 
+[[How to run it (Operator Guide)]]
+
 [[How it is designed (Architectural Guide)]]
  
 ***
 
-Current version: **1.0.0**
+Current version: **1.1.0**
 
 Copyright by [IKS GmbH](https://www.iks-gmbh.com)
 
