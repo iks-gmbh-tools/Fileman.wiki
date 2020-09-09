@@ -14,7 +14,7 @@ c) Navigate into the "Fileman-Frontend" subdirectory under your chosen Git check
 
 ## 2) Frontend - Running the application
 
-a) Navigate into the "Fileman-Frontend" subdirectory under your chosen Git checkout path and run the command `ng serve`. Now execute the command `ng serve`. (This will make the Fileman frontend available under "http://localhost:4200/fileman").
+a) Navigate into the "Fileman-Frontend" subdirectory under your chosen Git checkout path and run the command `ng serve`. This will make the Fileman frontend available under "http://localhost:4200/fileman".
 
 ## 3) Backend - Setup
 
