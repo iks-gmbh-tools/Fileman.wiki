@@ -7,7 +7,7 @@ The frontend is based on Angular. So you need a corresponding IDE (i.e. for supp
 
 a) Install *Node.js* (as you need its package manager *Node Package Manager*, shortly called *npm*). Download it [here](https://nodejs.org/en/download/). 
 
-b) Install the *Angular CLI* by executing the command `npm install -g @angular/cli` in the terminal of the IDE.
+b) Install the *Angular CLI* by executing the command `npm install -g @angular/cli`, either in your system command line terminal or (this is equivalent) in the terminal view of your IDE.
 
 c) Navigate into the "Fileman-Frontend" subdirectory under your chosen Git checkout path and run the command `npm install`. This will download all necessary dependencies into a subfolder "node_modules". (This is large and therefore not contained in the Fileman GitHub repository.)
 
