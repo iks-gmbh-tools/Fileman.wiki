@@ -18,9 +18,9 @@ a) Navigate into the "Fileman-Frontend" subdirectory under your chosen Git check
 
 ## 3) Backend - Setup
 
-a) Download *Java* [here](https://www.oracle.com/de/java/technologies/javase-downloads.html). If you only want to run the application, it is enough to download the JRE (the JDK is only needed if you also want to take part in development). The minimum version needed to work with the backend is Java 8. However, we recommend using Java 10 or higher.
+a) Install *Java*. If you only want to run the application, it is enough to download the JRE (the JDK is only needed if you also want to take part in development). The minimum version needed to work with the backend is Java 8. However, we recommend using Java 10 or higher. You can download Java [here](https://www.oracle.com/de/java/technologies/javase-downloads.html). After the installation, check whether the "JAVA_HOME" enviroment variable has been created in your system (and create it if necessary), pointing to the JRE installation directory (e.g. "C:\Program Files\Java\jre-10.0.2"). Also check whether the entry "%JAVA_HOME%\bin" is existing in your "Path" variable (and add it if necessary).
 
-b) Download the build tool *Maven* [here](https://maven.apache.org/download.cgi).
+b) Install the build tool *Maven*. Download *Maven* [here](https://maven.apache.org/download.cgi). After the installation, you need to add the "MVN_HOME" environment variable to your system, pointing to the Maven main directory (e.g. "C:\dev\apache-maven-3.6.3"). Also make sure to add the entry "%MVN_HOME%\bin" to your "Path" variable.
 
 c) To initially build the Fileman backend, you need to navigate into the "Fileman-Backend" subdirectory under your chosen Git checkout path and run the Maven command `mvn clean install`.
 
