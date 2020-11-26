@@ -24,3 +24,17 @@ For uploading subsequent versions of the same file (by re-selecting a file in th
 Files can be downloaded in 2 ways:
 - manually: after login with a user (all user types) by clicking on the "Download" action icon in one of the file layouts.
 - automatically: from another application. Details about the integration with another application are given in the [Architectural Guide](How-it-is-designed-(Architectural-Guide)).
+
+## Managing file groups
+Admin users can manage file groups by selecting the "File Groups" option in the "Display" select box in the menu bar. Adding and editing file groups works analogously to adding and editing files and users. When creating a file group, a name has to be given, otherwise the file group can either be created empty or contain any number of files that have already been uploaded. One or multiple of these files can be selected in the "Files" multi-select box, which is part of the new/edit view for file groups.
+
+Managing the assignment between files and file groups can be done from both sides, either from the file group configuration or from the file configuration. While the file group configuration is only available for admins, writers can also edit the assignment from the file configuration side. This can be done by selecting one or multiple file groups using the "File Groups" multi-select box in the new/edit view for files.
+
+As soon as any file groups have been created, those file groups can be used for filtering and grouping the file view. For this, an addition filter bar appears in the file view (only if any file groups are present). In the filter bar, either "No grouping" can be selected, so that all files will be displayed as previously, or any number of existing file groups can be selected, which will then be displayed below each other in the file list, each with all files contained in that file group. Therefore, as files can be assigned to multiple file groups, it is possible that a file is displayed multiple times in the view (if multiple of the file groups containing the file are selected at once). Files that are not part of the selected file groups are not displayed.
+
+## Managing tenants
+Admin users can manage tenants by selecting the "Tenants" option in the "Display" select box in the menu bar. Adding and editing tenants works analogously to adding and editing files, users, and file groups. To define a tenant, only a name is necessary, so the adding and editing views only contain a single input field for the tenant name.
+
+Initially, no users are assigned to a newly created tenant (also not the admin user who created the tenant). Assigning users to tenants is done in the user configuration ("Users" option in the "Display" select box). There, in the new/edit view for users, one or multiple tenants can be selected in the "Tenants" multi-select box. Only if a user has been assigned to a tenant, the user can login for that tenant and view the data linked to that tenant.
+
+Files and file groups are tenant-specific, i.e. if they have been created for a specific tenant, they can only be accessed by users who are logged in for that tenant. In contrast, users and tenants are not tenant-specific, so when an admin user is viewing these data, the displayed data items are not dependent on the tenant that the user has chosen for the login.
